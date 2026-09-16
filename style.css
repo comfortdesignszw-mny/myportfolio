@@ -3,7 +3,6 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'Segoe UI', sans-serif;
-}
 
   /* Create a background layer behind all content */
  body::after {
@@ -22,9 +21,10 @@
   width: 100%;
   height: 100%;
   z-index: -1; /* Pushes the image behind your website content */
+ }
 }
 
- : root {
+ :root {
     --dark-bg: rgb(29, 28, 28);
     --darker-bg: rgb(24, 15, 15);
     --accent: rgb(10, 68, 68);
@@ -118,7 +118,7 @@
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   
   /* Interactive hover state with intensified glow and lift */
- .hero: hover {
+ .hero:hover {
   background: rgba(255, 255, 255, 0.08);
   border-color: rgba(0, 245, 255, 0.5);
   box-shadow: 0 12px 48px 0 rgba(0, 245, 255, 0.35),
@@ -301,4 +301,4 @@
    font-size: 1.5rem;
    padding-left: 2rem;
  }
-
+}
